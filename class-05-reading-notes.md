@@ -12,3 +12,4 @@
 -finds all files, copies them, and shows results.
 
 ##Think about any real-life scenarios from your cultural context where the use of command line tools could be beneficial. Describe one such scenario and explain how a specific command line tool would help address the situation.
+-Being in the middle of transferring a file and the internet goes down or power outage.
