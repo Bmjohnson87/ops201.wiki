@@ -2,9 +2,14 @@
 - collection of databases 
 
 ## What are the two types of registry settings stored for each Windows user account?
-- system wide registry
+- system wide registry located in C:\Windows\System32\Config\
+- user account has its own registry located in: C:\Windows\Users\Name
+
 
 ## What are “registry hacks” and why might someone want to use them?
+-"registry hacks" online that tell you what settings you need to change to accomplish a particular task."
+- "This is especially useful when you're looking for options that aren't normally exposed in Windows."
+<https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/>
 
 ## What are some common tasks you can perform by editing the Windows Registry?
 
